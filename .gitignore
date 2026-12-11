@@ -1,5 +1,6 @@
 .venv/
 site/
+.DS_Store
 
 # This keeps md files that Im working on.
 #   - Tech blogging files.
