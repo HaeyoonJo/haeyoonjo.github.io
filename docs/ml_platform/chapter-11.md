@@ -6,7 +6,7 @@
 
 Deploying a model is not the end of the ML lifecycle. Production systems require both operational monitoring and ML-specific monitoring. Explainability complements these by revealing which inputs contribute to predictions.
 
-![overview](../assets/images/posts/chapter_11_overview.png)
+![overview](images/chapter_11_overview.png)
 
 ## 2. Monitoring (11.1)
 

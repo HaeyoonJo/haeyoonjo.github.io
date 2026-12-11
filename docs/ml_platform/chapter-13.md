@@ -6,7 +6,7 @@
 
 A working LLM prototype becomes a production system through managed prompts, semantic evaluation, adversarial testing, safety controls, and cost optimization. The chapter extends DakkaBot with these operational practices.
 
-![overview](../assets/images/posts/chapter_13_overview.png)
+![overview](images/chapter_13_overview.png)
 
 ## 2. Prompt engineering (13.1)
 

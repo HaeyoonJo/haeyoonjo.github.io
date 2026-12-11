@@ -6,7 +6,7 @@
 
 LLMOps extends existing MLOps infrastructure with retrieval, embeddings, prompt management, semantic evaluation, and token-aware observability. The chapter builds DataKrypt's internal documentation chatbot, DakkaBot.
 
-![overview](../assets/images/posts/chapter_12_overview.png)
+![overview](images/chapter_12_overview.png)
 
 ## 2. LLMOps: New challenges, familiar principles (12.1)
 

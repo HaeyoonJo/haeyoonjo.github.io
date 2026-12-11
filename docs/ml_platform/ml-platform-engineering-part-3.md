@@ -12,7 +12,7 @@
 
 **Source boundary:** This guide summarizes only the supplied chapters. “Observed” means the book shows or states a result from its example. “Expected / recommended” means a design goal, suggestion, or general claim - not a measured result from a new experiment.
 
-![Original architecture diagram: data preparation to training and validation](../assets/images/posts/chapters-7-8-pipeline-architecture.png)
+![Original architecture diagram: data preparation to training and validation](images/chapters-7-8-pipeline-architecture.png)
 
 ## Part 3 in one view
 
