@@ -1,6 +1,7 @@
 .venv/
 site/
 .DS_Store
+/docs/interview_preparation/
 
 # This keeps md files that Im working on.
 #   - Tech blogging files.
